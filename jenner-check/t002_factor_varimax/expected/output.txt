@@ -1,0 +1,61 @@
+                                                   homework_chapter7               03:16 Friday, December 18, 2026     1
+
+
+                                                  The FACTOR Procedure
+
+                                      Initial Factor Method: Principal Components
+
+                                 2 factors will be retained by the MINEIGEN criterion.
+
+                     Eigenvalues of the Correlation Matrix: Total = 5.00000000 Average = 1.00000000
+                                         Eigenvalue   Difference   Proportion   Cumulative
+                              Factor 1       3.7526       2.7124       0.7505       0.7505
+                              Factor 2       1.0402       0.8921       0.2080       0.9586
+                              Factor 3       0.1481       0.0897       0.0296       0.9882
+                              Factor 4       0.0584       0.0578       0.0117       0.9999
+                              Factor 5       0.0006                    0.0001       1.0000
+
+                                                     Factor Pattern
+                                                           Factor1    Factor2
+                                           X1              0.35049    0.92792
+                                           X2              0.97604   -0.09686
+                                           X3              0.93971    0.23601
+                                           X4              0.93958   -0.23403
+                                           X5              0.95461   -0.24363
+
+                                           Variance Explained by Each Factor
+                                                    Factor1    Factor2
+                                                  3.7526428  1.0402434
+
+                                     Final Communality Estimates: Total = 4.792886
+                                                X1               0.9839
+                                                X2               0.9620
+                                                X3               0.9388
+                                                X4               0.9376
+                                                X5               0.9706
+
+                                                Rotation Method: Varimax
+
+                                            Orthogonal Transformation Matrix
+                                                                 1          2
+                                           1               0.96073    0.27750
+                                           2              -0.27750    0.96073
+
+                                                 Rotated Factor Pattern
+                                                           Factor1    Factor2
+                                           X1              0.07922    0.98874
+                                           X2              0.96458    0.17779
+                                           X3              0.83731    0.48751
+                                           X4              0.96763    0.03590
+                                           X5              0.98473    0.03084
+
+                                           Variance Explained by Each Factor
+                                                    Factor1    Factor2
+                                                  3.5437734  1.2491128
+
+                                     Final Communality Estimates: Total = 4.792886
+                                                X1               0.9839
+                                                X2               0.9620
+                                                X3               0.9388
+                                                X4               0.9376
+                                                X5               0.9706

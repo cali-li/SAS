@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_factor_varimax",
+  "source_file": "factor_analysis2.sas",
+  "source_blob_sha": "c65f330cb3731b07691e5f33177f1bbbc342544d",
+  "source_commit": "4c29b6cb2899193fba7bbeb403e1d814059b2f9c",
+  "notes": "Their script, byte-identical; inline cards data; only autoexec adds options obs=100."
+}

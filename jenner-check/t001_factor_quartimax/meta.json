@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_factor_quartimax",
+  "source_file": "factor_analysis.sas",
+  "source_blob_sha": "e52946c12aa7efcdbda41042b8d55c003b364cfb",
+  "source_commit": "4c29b6cb2899193fba7bbeb403e1d814059b2f9c",
+  "notes": "Their script, byte-identical; inline cards data; only autoexec adds options obs=100."
+}

@@ -1,0 +1,23 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          title 'homework_chapter7';
+4          data lll;
+5          input number$ 1-2 X1-X5;
+6          cards;
+14         ;
+
+NOTE: The data set WORK.LLL has 7 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+15         proc factor data=lll rotate=varimax;
+16         var X1-X5;
+17         run;
+NOTE: PROCEDURE FACTOR used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
