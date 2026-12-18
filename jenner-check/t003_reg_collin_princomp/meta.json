@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_reg_collin_princomp",
+  "source_file": "pca_analysis2.sas",
+  "source_blob_sha": "3f50233ddf3d02412a38b8c84d508e48687a8d71",
+  "source_commit": "4c29b6cb2899193fba7bbeb403e1d814059b2f9c",
+  "notes": "Their script, byte-identical; inline cards data; only autoexec adds options obs=100."
+}

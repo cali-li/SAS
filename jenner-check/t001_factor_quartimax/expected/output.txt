@@ -1,0 +1,68 @@
+                                                   homework_chapter7               03:16 Friday, December 18, 2026     1
+
+
+                                                  The FACTOR Procedure
+
+                                      Initial Factor Method: Principal Components
+
+                                  4 factors will be retained by the NFACTOR criterion.
+
+                     Eigenvalues of the Correlation Matrix: Total = 6.00000000 Average = 1.00000000
+                                         Eigenvalue   Difference   Proportion   Cumulative
+                              Factor 1       2.1828       0.5761       0.3638       0.3638
+                              Factor 2       1.6067       0.6872       0.2678       0.6316
+                              Factor 3       0.9195       0.2728       0.1533       0.7848
+                              Factor 4       0.6468       0.0778       0.1078       0.8926
+                              Factor 5       0.5689       0.4937       0.0948       0.9875
+                              Factor 6       0.0752                    0.0125       1.0000
+
+                                                     Factor Pattern
+                                                Factor1    Factor2    Factor3    Factor4
+                                X1              0.83189   -0.45076    0.06929    0.16533
+                                X2             -0.74526    0.06157    0.32946   -0.27057
+                                X3              0.03498    0.94180   -0.15794   -0.15477
+                                X4              0.40941    0.21503    0.86260   -0.05832
+                                X5             -0.73006    0.04057    0.18642    0.64143
+                                X6              0.48327    0.68181   -0.04891    0.32776
+
+                                           Variance Explained by Each Factor
+                                         Factor1    Factor2    Factor3    Factor4
+                                       2.1828438  1.6067083  0.9195175  0.6467569
+
+                                     Final Communality Estimates: Total = 5.355827
+                                                X1               0.9274
+                                                X2               0.7410
+                                                X3               0.9371
+                                                X4               0.9613
+                                                X5               0.9808
+                                                X6               0.8082
+
+                                               Rotation Method: Quartimax
+
+                                            Orthogonal Transformation Matrix
+                                                      1          2          3          4
+                                1              -0.83928    0.21282    0.29917   -0.40101
+                                2               0.27884    0.95147    0.12898    0.01758
+                                3               0.20188   -0.19041    0.94363    0.18042
+                                4              -0.42083    0.11467   -0.05852    0.89796
+
+                                                 Rotated Factor Pattern
+                                                Factor1    Factor2    Factor3    Factor4
+                                X1             -0.87947   -0.24608    0.24646   -0.18056
+                                X2              0.82303   -0.19379    0.11170    0.11642
+                                X3              0.26650    0.91587   -0.00805   -0.16495
+                                X4             -0.08496    0.12079    0.96760   -0.05713
+                                X5              0.39175   -0.07872   -0.07480    0.90309
+                                X6             -0.36329    0.79847    0.16719    0.10368
+
+                                           Variance Explained by Each Factor
+                                         Factor1    Factor2    Factor3    Factor4
+                                       1.8145249  1.5952656  1.0430890  0.9029470
+
+                                     Final Communality Estimates: Total = 5.355827
+                                                X1               0.9274
+                                                X2               0.7410
+                                                X3               0.9371
+                                                X4               0.9613
+                                                X5               0.9808
+                                                X6               0.8082

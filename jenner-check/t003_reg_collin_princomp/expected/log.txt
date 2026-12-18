@@ -1,0 +1,52 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          title 'homework_chapter7';
+4          data lll;
+5          input number$ 1-2 X1 X2 X3 Y;
+6          cards;
+18         ;
+
+NOTE: The data set WORK.LLL has 11 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+19         proc reg data=lll;
+20         model Y=X1 X2 X3/tol vif collin;
+21         run;
+22         proc princomp data=lll out=out1 prefix=f;
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+23         var X1-X3;
+24         run;
+NOTE: Eigenvalues of the Correlation Matrix:
+NOTE:   f1: Eigenvalue=1.999155  Proportion=0.6664  Cumulative=0.6664
+NOTE:   f2: Eigenvalue=0.998154  Proportion=0.3327  Cumulative=0.9991
+NOTE:   f3: Eigenvalue=0.002691  Proportion=0.0009  Cumulative=1.0000
+NOTE: Eigenvectors:
+NOTE:   Variable             f1         f2         f3
+NOTE:   X1              0.706330   -0.035689    0.706982
+NOTE:   X2              0.043501    0.999029    0.006971
+NOTE:   X3              0.706544   -0.025830   -0.707197
+NOTE: Number of Observations: 11
+NOTE: Analysis based on Correlation Matrix
+NOTE: The data set WORK.OUT1 has 11 observations and 8 variables.
+NOTE: PROCEDURE PRINCOMP used (Total process time):
+      real time           0.13 seconds
+      cpu time            0.11 seconds
+      
+
+25         proc print data=out1;
+26         run;
+
+NOTE: There were 11 observations read from the data set WORK.OUT1.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

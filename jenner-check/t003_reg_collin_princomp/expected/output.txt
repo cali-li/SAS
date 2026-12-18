@@ -1,0 +1,95 @@
+                                                   homework_chapter7               03:16 Friday, December 18, 2026     1
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                                 Dependent Variable: Y                                                  
+
+                                         Number of Observations Read        11
+                                         Number of Observations Used        11
+
+                                                  Analysis of Variance                       
+
+                                                       Sum of      Mean
+                           Source                 DF    Squares    Square   F Value    Pr > F
+                           ---------------  --------  ---------  --------  --------  --------
+                           Model                   3  204.77614  68.25871    285.61    <.0001
+                           Error                   7    1.67295   0.23899                    
+                           Corrected Total        10  206.44909                              
+
+                               Root MSE             0.48887    R-Square            0.9919
+                               Dependent Mean      21.89091    Adj R-Sq            0.9884
+                               Coeff Var            2.23321
+
+                                                  Parameter Estimates                                
+
+                                        Parameter  Standard                                  Variance
+                   Variable         DF   Estimate     Error   t Value  Pr > |t|  Tolerance  Inflation
+                   ---------  --------  ---------  --------  --------  --------  ---------  ---------
+                   Intercept         1  -10.12799   1.21216     -8.36    <.0001          .          0
+                   X1                1   -0.05140   0.07028     -0.73    0.4883    0.00538  185.99747
+                   X2                1    0.58695   0.09462      6.20    0.0004    0.98144    1.01891
+                   X3                1    0.28685   0.10221      2.81    0.0263    0.00537  186.11002
+
+                                               Collinearity Diagnostics                              
+
+                                                                   Proportion of Variation
+                    Number  Eigenvalue  Condition Index   Intercept          X1        X2          X3
+                  --------  ----------  ---------------  ----------  ----------  --------  ----------
+                         1     3.83840          1.00000  0.00098654  0.00000759   0.01092  0.00000698
+                         2     0.14837          5.08625     0.00533  0.00007034   0.93849  0.00006193
+                         3     0.01317         17.07319     0.77435     0.00150   0.03304     0.00107
+                         4  0.00005447        265.46126     0.21933     0.99842   0.01755     0.99886
+
+                                                   homework_chapter7               03:16 Friday, December 18, 2026     2
+
+                                                 The PRINCOMP Procedure
+
+                                                 Observations        11
+                                                 Variables            3
+
+                                                   Simple Statistics               
+
+                                                       X1           X2           X3
+
+                                    Mean      194.5909091  3.300000000  139.7363636
+                                    StD        29.9995151  1.649242250   20.6344020
+
+                                                   Correlation Matrix          
+
+                                                         X1        X2        X3
+
+                                         X1          1.0000    0.0259    0.9973
+                                         X2          0.0259    1.0000    0.0357
+                                         X3          0.9973    0.0357    1.0000
+
+                                     Eigenvalues of the Correlation Matrix          
+
+                                      Eigenvalue  Difference  Proportion  Cumulative
+
+                                   1  1.99915493  1.00100076      0.6664      0.6664
+                                   2  0.99815418  0.99546329      0.3327      0.9991
+                                   3  0.00269089                  0.0009      1.0000
+
+                                                      Eigenvectors             
+
+                                                         f1        f2        f3
+
+                                         X1        0.706330  -.035689  0.706982
+                                         X2        0.043501  0.999029  0.006971
+                                         X3        0.706544  -.025830  -.707197
+                                                   homework_chapter7               03:16 Friday, December 18, 2026     3
+
+                  Obs    number      X1      X2      X3       Y           f1          f2           f3
+
+                    1      1       149.3    4.2    108.1    15.9    -2.12589     0.63866     0.020722
+                    2      2       161.2    4.1    114.8    16.4    -1.61893     0.55554     0.071113
+                    3      3       171.5    3.1    123.2    19.0    -1.11517    -0.07298     0.021730
+                    4      4       175.5    3.1    126.9    19.1    -0.89430    -0.08237    -0.010813
+                    5      5       180.8    1.1    132.1    18.8    -0.64421    -1.30669    -0.072582
+                    6      6       190.7    2.2    137.7    20.4    -0.19035    -0.65915    -0.026553
+                    7      7       202.1    2.1    146.0    22.7     0.35962    -0.74367    -0.042781
+                    8      8       212.4    5.6    154.1    26.5     0.97180     1.35406    -0.062863
+                    9      9       226.1    5.0    162.3    28.1     1.55932     0.96405    -0.023574
+                   10      10      231.9    5.1    164.3    27.6     1.76700     1.01522     0.044988
+                   11      11      239.0    0.7    167.6    26.3     1.93110    -1.66266     0.080613
+
